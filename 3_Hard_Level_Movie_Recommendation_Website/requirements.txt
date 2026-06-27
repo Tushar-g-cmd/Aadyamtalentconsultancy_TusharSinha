@@ -1,0 +1,4 @@
+# Node.js Backend dependencies (installable via npm install):
+# - express
+# - cors
+# - mongoose

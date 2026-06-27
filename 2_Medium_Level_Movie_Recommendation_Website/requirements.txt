@@ -1,0 +1,5 @@
+# Zero package dependencies required.
+# Uses React, ReactDOM, and Babel loaded directly via standard secure CDN:
+# - react@18
+# - react-dom@18
+# - babel@standalone
